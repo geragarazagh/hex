@@ -2,7 +2,7 @@
 name: hex
 description: "Opens Apple's native colour loupe to pick a screen colour as #RRGGBB or checks #HEX status via hex-cli. Use when asking the user to pick a colour from their Mac screen, checking #HEX status, or customizing #HEX."
 license: MIT
-compatibility: "macOS 13 or later (Apple Silicon) with #HEX installed (brew install geragarazagh/tap/hex or /Applications/#HEX.app)."
+compatibility: "Apple silicon Mac with #HEX installed (brew install geragarazagh/tap/hex or /Applications/#HEX.app)."
 ---
 
 # #HEX

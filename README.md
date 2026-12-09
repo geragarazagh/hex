@@ -8,7 +8,7 @@ Color picker for Mac. A click on any pixel of the screen copies its HEX code.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="docs/picked.webp"><img src="docs/picked-light.webp" width="830" alt="After the click: the fifth code, #180802, in TextEdit"></picture>
 
-Apple silicon, macOS 13 or later.
+Apple silicon.
 
 ## Install
 
