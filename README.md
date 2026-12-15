@@ -2,7 +2,7 @@
 
 # #HEX
 
-Color picker for Mac. A click on any pixel of the screen copies its HEX code.
+Color picker for Mac: a click on any pixel copies its HEX code.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="docs/pick.webp"><img src="docs/pick-light.webp" width="830" alt="Mondrian’s Composition II in Red, Blue, and Yellow (1930) in Preview, the macOS loupe on the black line beside the red field; #HEX’s settings and a TextEdit with four picked codes beside it"></picture>
 
