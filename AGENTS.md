@@ -4,7 +4,7 @@ Zero-permission macOS pixel colour picker (`#RRGGBB` sRGB via `NSColorSampler` +
 
 ## Architecture
 
-- `main.swift` — `App` delegate, `NSColorSampler` loupe, `App.hex(_:)` sRGB conversion.
+- `main.swift` — `App` delegate, `NSColorSampler` loupe, `App.hex(_:)` sRGB conversion; `--pasteboard NAME` copies to a named pasteboard (tests).
 - `cli.swift` — `hex-cli` (`pick`, `status`, `--version`, `--help`) with `answersForItself()` guard.
 - `window.swift` — shared 340 pt fixed settings window, Carbon hot-key recorder, Open at Login helper.
 - `updates.swift` — Sparkle 2.10.1 updater.

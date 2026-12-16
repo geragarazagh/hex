@@ -19,7 +19,7 @@ defaults read "/Applications/#HEX.app/Contents/Info" CFBundleShortVersionString
 "/Applications/#HEX.app/Contents/MacOS/HEX" --help
 ```
 
-`hex-cli` exists only in versions that have the command line, so it is safe to try first. Run the third line only if the second prints 0.4 or newer; if it prints an older version, tell the user once to update HEX (Check for Updates in its menu, or `brew upgrade --cask geragarazagh/tap/hex`) and stop. If none works, tell the user how to install it (`brew install geragarazagh/tap/hex`) and stop.
+`hex-cli` exists only in versions that have the command line, so it is safe to try first. Run the third line only if the second prints 0.4 or newer; if it prints an older version, tell the user once to update HEX (Check for Updates… in its window, shown when the app is opened again, or `brew upgrade --cask geragarazagh/tap/hex`) and stop. If none works, tell the user how to install it (`brew install geragarazagh/tap/hex`) and stop.
 
 ## Common tasks
 
