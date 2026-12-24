@@ -56,7 +56,7 @@ private func hxRunning() -> Bool {
     """
     let guiFlags: Set<String> = ["--login", "--background", "--pasteboard"]
     guard let cmd = rest.first else {
-        if named { print(usage); exit(0) }
+        if named || !hexAnswersForItself() { print(usage); exit(0) }
         return false
     }
     switch cmd {
