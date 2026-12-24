@@ -68,7 +68,8 @@ private func hxRunning() -> Bool {
     case "pick", "status":
         break
     default:
-        if named || (cmd.hasPrefix("--") && !guiFlags.contains(cmd)) { hxFail(usage) }
+        // Typed in a terminal, a word it does not know (`HEX stauts`) opened a second #HEX.
+        if named || !guiFlags.contains(cmd) && (cmd.hasPrefix("--") || !hexAnswersForItself()) { hxFail(usage) }
         return false
     }
     if hexAnswersForItself() {
